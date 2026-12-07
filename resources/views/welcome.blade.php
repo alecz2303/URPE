@@ -270,7 +270,7 @@
                         Creciendo junto a <span class="text-cyan-600">ellos.</span>
                     </h2>
                     <p class="mt-7 text-lg leading-8 text-slate-600">
-                        URPE nació a partir de la inquietud y el compromiso de ofrecer una atención más especializada y humana a niños con problemas neurológicos que requieren rehabilitación física.
+                        La Unidad de Rehabilitación Pediátrica Evolutiva (URPE) nació a partir de la inquietud y el compromiso de ofrecer una atención más especializada y humana a niños con problemas neurológicos que requieren rehabilitación física.
                     </p>
                     <p class="mt-5 text-lg leading-8 text-slate-600">
                         Desde el inicio, su propósito ha sido <strong class="font-bold text-slate-800">potenciar al máximo las capacidades de cada niño</strong>, favorecer su desarrollo y autonomía, y contribuir a mejorar su bienestar y la calidad de vida de sus familias.
